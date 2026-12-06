@@ -1,3 +1,5 @@
+<img src=".github/brand/header.svg" width="100%" alt="SCS HashFS Reader (pure Python) · a Blackrose Corporation product" />
+
 # SCS HashFS Reader (pure Python)
 
 Read the game archives (`.scs`, **HashFS v2**) of **American Truck Simulator / Euro Truck Simulator 2** (1.50+) and
@@ -22,4 +24,11 @@ Based on the format work in [sk-zk/TruckLib](https://github.com/sk-zk/TruckLib) 
 [sk-zk/GisDeflate](https://github.com/sk-zk/GisDeflate). No game files are included. Code comments are in Spanish.
 
 ---
-Made by [alicetech-dev](https://github.com/alicetech-dev).
+<div align="center">
+
+<img src=".github/brand/logo.svg" width="380" alt="Blackrose Corporation" />
+
+**A Blackrose Corporation product** · founded and led by **Blackrose**, founder &amp; CEO · [github.com/alicetech-dev](https://github.com/alicetech-dev)<br>
+<sub>Un producto de Blackrose Corporation · fundada y dirigida por Blackrose, fundadora y CEO</sub>
+
+</div>
